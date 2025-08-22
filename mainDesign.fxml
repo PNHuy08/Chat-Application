@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="1300.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.FXMLMainDesign">
+   <children>
+      <AnchorPane fx:id="main_Form" prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <BorderPane prefHeight="600.0" prefWidth="1100.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <center>
+                  <AnchorPane fx:id="ct_Form" prefHeight="751.0" prefWidth="1160.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <HBox fx:id="ct_SettingForm" prefHeight="750.4" prefWidth="1160.0" styleClass="white-background" stylesheets="@mainDesign.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <VBox alignment="TOP_CENTER" prefHeight="750.0" prefWidth="160.0" stylesheets="@mainDesign.css">
+                                 <children>
+                                    <Pane prefHeight="40.0" prefWidth="160.0">
+                                       <children>
+                                          <Label layoutX="44.0" layoutY="4.0" text="Cài đặt">
+                                             <font>
+                                                <Font name="System Bold" size="22.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </Pane>
+                                    <Button fx:id="setting_AccountBtn" mnemonicParsing="false" onAction="#accountBtn" prefHeight="32.0" prefWidth="125.0" styleClass="setting-btn" stylesheets="@mainDesign.css" text="Tài khoản" textAlignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets top="10.0" />
+                                       </VBox.margin>
+                                    </Button>
+                                    <Button fx:id="setting_DataBtn" mnemonicParsing="false" onAction="#dataBtn" prefHeight="32.0" prefWidth="125.0" styleClass="setting-btn" stylesheets="@mainDesign.css" text="Dữ liệu" textAlignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets top="10.0" />
+                                       </VBox.margin>
+                                    </Button>
+                                    <Button fx:id="setting_NotificationBtn" mnemonicParsing="false" onAction="#notificationBtn" prefHeight="32.0" prefWidth="125.0" styleClass="setting-btn" stylesheets="@mainDesign.css" text="Thông báo">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets top="10.0" />
+                                       </VBox.margin>
+                                    </Button>
+                                 </children>
+                                 <styleClass>
+                                    <String fx:value="white-background" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                              </VBox>
+                              <AnchorPane prefHeight="200.0" prefWidth="1000.0">
+                                 <children>
+                                    <AnchorPane fx:id="account_Form" prefHeight="750.4" prefWidth="1000.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                       <children>
+                                          <AnchorPane fx:id="account_MenuForm" prefHeight="750.0" prefWidth="500.0" stylesheets="@mainDesign.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                             <children>
+                                                <Label layoutX="38.0" layoutY="23.0" text="Đổi mật khẩu">
+                                                   <font>
+                                                      <Font name="System Bold" size="16.0" />
+                                                   </font>
+                                                   <padding>
+                                                      <Insets bottom="5.0" />
+                                                   </padding>
+                                                </Label>
+                                                <Button fx:id="setting_ChangePass" layoutX="38.0" layoutY="53.0" mnemonicParsing="false" onAction="#changepasstBtn" prefHeight="32.0" prefWidth="150.0" styleClass="changepass-btn" stylesheets="@mainDesign.css" text="Thay đổi mật khẩu" textAlignment="CENTER">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Button>
+                                                <Label layoutX="38.0" layoutY="105.0" text="Xóa tài khoản">
+                                                   <font>
+                                                      <Font name="System Bold" size="16.0" />
+                                                   </font>
+                                                   <padding>
+                                                      <Insets bottom="5.0" />
+                                                   </padding>
+                                                </Label>
+                                                <Button fx:id="setting_Delete" layoutX="38.0" layoutY="136.0" mnemonicParsing="false" onAction="#deletetBtn" prefHeight="32.0" prefWidth="150.0" styleClass="delete-btn" stylesheets="@mainDesign.css" text="Xóa tài khoản" textAlignment="CENTER">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Button>
+                                             </children>
+                                             <styleClass>
+                                                <String fx:value="gray-background" />
+                                                <String fx:value="shadow" />
+                                             </styleClass>
+                                          </AnchorPane>
+                                          <AnchorPane fx:id="account_ChangepassForm" prefHeight="750.0" prefWidth="500.0" stylesheets="@mainDesign.css" AnchorPane.bottomAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                             <children>
+                                                <Label layoutX="37.0" layoutY="24.0" text="Thay đổi mật khẩu:">
+                                                   <font>
+                                                      <Font name="System Bold" size="16.0" />
+                                                   </font>
+                                                   <padding>
+                                                      <Insets bottom="5.0" />
+                                                   </padding>
+                                                </Label>
+                                                <HBox alignment="CENTER_LEFT" layoutX="37.0" layoutY="62.0" prefHeight="30.0" prefWidth="406.0">
+                                                   <children>
+                                                      <Label prefWidth="130.0" text="Nhập số điện thoại:">
+                                                         <font>
+                                                            <Font size="14.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="5.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <TextField fx:id="changepass_PhoneNumber" prefWidth="250.0" promptText="Nhập số điện thoại" styleClass="white-background" stylesheets="@mainDesign.css">
+                                                         <HBox.margin>
+                                                            <Insets left="5.0" />
+                                                         </HBox.margin>
+                                                      </TextField>
+                                                   </children>
+                                                </HBox>
+                                                <HBox alignment="CENTER_LEFT" layoutX="37.0" layoutY="99.0" prefHeight="30.0" prefWidth="406.0">
+                                                   <children>
+                                                      <Label prefWidth="130.0" text="Nhập mật khẩu cũ:">
+                                                         <font>
+                                                            <Font size="14.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="5.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <PasswordField fx:id="changepass_OldPass" prefWidth="250.0" promptText="Nhập mật khẩu (ít nhất 8 ký tự)">
+                                                         <HBox.margin>
+                                                            <Insets left="5.0" />
+                                                         </HBox.margin>
+                                                      </PasswordField>
+                                                   </children>
+                                                </HBox>
+                                                <HBox alignment="CENTER_LEFT" layoutX="37.0" layoutY="137.0" prefHeight="30.0" prefWidth="406.0">
+                                                   <children>
+                                                      <Label prefWidth="130.0" text="Nhập mật khẩu mới:">
+                                                         <font>
+                                                            <Font size="14.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="5.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <PasswordField fx:id="changepass_NewPass" prefWidth="250.0" promptText="Nhập mật khẩu (ít nhất 8 ký tự)">
+                                                         <HBox.margin>
+                                                            <Insets left="5.0" />
+                                                         </HBox.margin>
+                                                      </PasswordField>
+                                                   </children>
+                                                </HBox>
+                                                <HBox alignment="CENTER_LEFT" layoutX="37.0" layoutY="174.0" prefHeight="30.0" prefWidth="406.0">
+                                                   <children>
+                                                      <Label prefWidth="130.0" text="Nhập lại mật khẩu:">
+                                                         <font>
+                                                            <Font size="14.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="5.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <PasswordField fx:id="changepass_ReNewPass" prefWidth="250.0" promptText="Nhập lại mật khẩu">
+                                                         <HBox.margin>
+                                                            <Insets left="5.0" />
+                                                         </HBox.margin>
+                                                      </PasswordField>
+                                                   </children>
+                                                </HBox>
+                                                <Button fx:id="changepass_ConfirmBtn" layoutX="37.0" layoutY="224.0" mnemonicParsing="false" onAction="#changepass_ConfirmBtn" prefHeight="32.0" prefWidth="135.0" styleClass="changepass-btn" stylesheets="@mainDesign.css" text="Thay đổi mật khẩu" textAlignment="CENTER">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Button>
+                                             </children>
+                                             <styleClass>
+                                                <String fx:value="white-background" />
+                                                <String fx:value="shadow" />
+                                             </styleClass>
+                                          </AnchorPane>
+                                          <AnchorPane fx:id="account_DeleteForm" prefHeight="750.0" prefWidth="500.0" stylesheets="@mainDesign.css" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                             <children>
+                                                <Label layoutX="38.0" layoutY="23.0" text="Xác nhận xóa tài khoản:">
+                                                   <font>
+                                                      <Font name="System Bold" size="16.0" />
+                                                   </font>
+                                                   <padding>
+                                                      <Insets bottom="5.0" />
+                                                   </padding>
+                                                </Label>
+                                                <HBox alignment="CENTER_LEFT" layoutX="38.0" layoutY="60.0" prefHeight="30.0" prefWidth="406.0">
+                                                   <children>
+                                                      <Label prefWidth="122.0" text="Nhập số điện thoại:">
+                                                         <font>
+                                                            <Font size="14.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="5.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <TextField fx:id="delete_PhoneNumber" prefWidth="250.0" promptText="Nhập số điện thoại">
+                                                         <HBox.margin>
+                                                            <Insets left="5.0" />
+                                                         </HBox.margin>
+                                                      </TextField>
+                                                   </children>
+                                                </HBox>
+                                                <HBox alignment="CENTER_LEFT" layoutX="38.0" layoutY="98.0" prefHeight="30.0" prefWidth="406.0">
+                                                   <children>
+                                                      <Label prefWidth="122.0" text="Nhập mật khẩu:">
+                                                         <font>
+                                                            <Font size="14.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="5.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <PasswordField fx:id="delete_Password" prefWidth="250.0" promptText="Nhập mật khẩu (ít nhất 8 ký tự)">
+                                                         <HBox.margin>
+                                                            <Insets left="5.0" />
+                                                         </HBox.margin>
+                                                      </PasswordField>
+                                                   </children>
+                                                </HBox>
+                                                <Button fx:id="delete_ConfirmBtn" layoutX="38.0" layoutY="143.0" mnemonicParsing="false" onAction="#delete_ConfirmBtn" prefHeight="32.0" prefWidth="135.0" styleClass="delete-btn" stylesheets="@mainDesign.css" text="Xóa tài khoản" textAlignment="CENTER">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Button>
+                                             </children>
+                                             <styleClass>
+                                                <String fx:value="white-background" />
+                                                <String fx:value="shadow" />
+                                             </styleClass>
+                                          </AnchorPane>
+                                       </children>
+                                    </AnchorPane>
+                                    <AnchorPane fx:id="data_Form" prefHeight="750.4" prefWidth="1000.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+                                    <AnchorPane fx:id="notification_Form" prefHeight="750.4" prefWidth="1000.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </HBox>
+                        <HBox fx:id="ct_FriendForm" prefHeight="750.4" prefWidth="1160.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <VBox alignment="TOP_CENTER" prefWidth="160.0" stylesheets="@mainDesign.css">
+                                 <children>
+                                    <Button mnemonicParsing="false" prefHeight="35.0" prefWidth="125.0" styleClass="setting-btn" stylesheets="@mainDesign.css" text="Danh sách bạn bè" textAlignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets top="15.0" />
+                                       </VBox.margin>
+                                    </Button>
+                                    <Button mnemonicParsing="false" prefHeight="35.0" prefWidth="125.0" styleClass="setting-btn" stylesheets="@mainDesign.css" text="Kết bạn" textAlignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets top="15.0" />
+                                       </VBox.margin>
+                                    </Button>
+                                 </children>
+                                 <styleClass>
+                                    <String fx:value="gray-background" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                              </VBox>
+                              <VBox prefHeight="750.4" prefWidth="1000.0" stylesheets="@mainDesign.css">
+                                 <children>
+                                    <HBox alignment="CENTER" prefHeight="40.0" prefWidth="200.0" styleClass="transparent-background" stylesheets="@mainDesign.css">
+                                       <children>
+                                          <TextField prefHeight="30.0" prefWidth="225.0" promptText="Tìm kiếm" stylesheets="@mainDesign.css">
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                             <styleClass>
+                                                <String fx:value="dark-gray-background" />
+                                                <String fx:value="radius" />
+                                             </styleClass>
+                                          </TextField>
+                                          <Button mnemonicParsing="false" prefHeight="30.0" prefWidth="46.0" stylesheets="@mainDesign.css" text="Search">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                             <styleClass>
+                                                <String fx:value="radius" />
+                                                <String fx:value="dark-gray-background" />
+                                             </styleClass>
+                                          </Button>
+                                       </children>
+                                       <VBox.margin>
+                                          <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                       </VBox.margin>
+                                    </HBox>
+                                    <Pane prefHeight="2.0" prefWidth="200.0" styleClass="dark-gray-background" stylesheets="@mainDesign.css" />
+                                 </children>
+                                 <styleClass>
+                                    <String fx:value="white-background" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <AnchorPane fx:id="ct_UserForm" layoutX="7.0" prefHeight="750.4" prefWidth="1160.0" styleClass="white-background" stylesheets="@mainDesign.css" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane fx:id="user_UpdateForm" layoutX="250.0" layoutY="110.0" prefHeight="530.0" prefWidth="660.0" stylesheets="@mainDesign.css">
+                                 <children>
+                                    <HBox alignment="CENTER" layoutX="240.0" layoutY="14.0" prefHeight="160.0" prefWidth="180.0" styleClass="frame-image" stylesheets="@mainDesign.css" AnchorPane.leftAnchor="240.0" AnchorPane.rightAnchor="240.0">
+                                       <children>
+                                          <ImageView fx:id="update_Image" fitHeight="150.0" fitWidth="160.0" pickOnBounds="true" preserveRatio="true" />
+                                       </children>
+                                    </HBox>
+                                    <Button fx:id="update_ImportBtn" layoutX="280.0" layoutY="192.0" mnemonicParsing="false" onAction="#importUserImageBtn" prefHeight="36.0" prefWidth="100.0" styleClass="center-btn" stylesheets="@mainDesign.css" text="Thêm ảnh" />
+                                    <HBox alignment="CENTER_LEFT" layoutX="120.0" layoutY="248.0" prefHeight="40.0" prefWidth="420.0">
+                                       <children>
+                                          <Label prefWidth="105.0" text="Số điện thoại:">
+                                             <font>
+                                                <Font name="System Bold" size="16.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="update_PhoneNumber" prefHeight="32.0" prefWidth="280.0" promptText="Nhập số điện thoại" styleClass="white-background" stylesheets="@mainDesign.css">
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                          </TextField>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" layoutX="120.0" layoutY="288.0" prefHeight="40.0" prefWidth="420.0">
+                                       <children>
+                                          <Label prefWidth="105.0" text="Họ và tên:">
+                                             <font>
+                                                <Font name="System Bold" size="16.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="update_Name" prefHeight="32.0" prefWidth="280.0" promptText="Nhập họ và tên" styleClass="white-background" stylesheets="@mainDesign.css">
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                          </TextField>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" layoutX="120.0" layoutY="328.0" prefHeight="40.0" prefWidth="420.0">
+                                       <children>
+                                          <Label prefWidth="105.0" text="Ngày sinh:">
+                                             <font>
+                                                <Font name="System Bold" size="16.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="update_Birthday" prefHeight="32.0" prefWidth="280.0" promptText="Nhập ngày sinh" styleClass="white-background" stylesheets="@mainDesign.css">
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                          </TextField>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" layoutX="120.0" layoutY="368.0" prefHeight="40.0" prefWidth="420.0">
+                                       <children>
+                                          <Label prefWidth="105.0" text="Email:">
+                                             <font>
+                                                <Font name="System Bold" size="16.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="update_Email" prefHeight="32.0" prefWidth="280.0" promptText="Nhập email" styleClass="white-background" stylesheets="@mainDesign.css">
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                          </TextField>
+                                       </children>
+                                    </HBox>
+                                    <Button fx:id="update_ConfirmBtn" layoutX="144.0" layoutY="440.0" mnemonicParsing="false" onAction="#update_ConfirmBtn" prefHeight="36.0" prefWidth="100.0" styleClass="center-btn" stylesheets="@mainDesign.css" text="Xác nhận" />
+                                    <Button fx:id="update_ClearBtn" layoutX="282.0" layoutY="440.0" mnemonicParsing="false" onAction="#update_ClearBtn" prefHeight="36.0" prefWidth="100.0" styleClass="center-btn" stylesheets="@mainDesign.css" text="Xóa" />
+                                    <Button fx:id="update_CancleBtn" layoutX="416.0" layoutY="440.0" mnemonicParsing="false" onAction="#update_CancleBtn" prefHeight="36.0" prefWidth="100.0" styleClass="center-btn" stylesheets="@mainDesign.css" text="Hủy" />
+                                 </children>
+                                 <styleClass>
+                                    <String fx:value="user-background" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                              </AnchorPane>
+                              <AnchorPane fx:id="user_DataForm" layoutX="300.0" layoutY="150.0" prefHeight="450.0" prefWidth="560.0" stylesheets="@mainDesign.css" visible="false">
+                                 <children>
+                                    <HBox alignment="CENTER" layoutX="195.0" layoutY="14.0" prefHeight="160.0" prefWidth="170.0" styleClass="frame-image" stylesheets="@mainDesign.css" AnchorPane.leftAnchor="195.0" AnchorPane.rightAnchor="195.39999999999998">
+                                       <children>
+                                          <ImageView fx:id="user_Image" fitHeight="150.0" fitWidth="160.0" pickOnBounds="true" preserveRatio="true" />
+                                       </children>
+                                    </HBox>
+                                    <VBox alignment="CENTER" layoutY="182.0" prefHeight="51.0" prefWidth="560.0">
+                                       <children>
+                                          <Label fx:id="user_Name" prefHeight="50.0" text="User Name" textAlignment="CENTER">
+                                             <font>
+                                                <Font name="System Bold" size="30.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </VBox>
+                                    <HBox alignment="CENTER_LEFT" layoutX="70.0" layoutY="243.0" prefHeight="40.0" prefWidth="420.0">
+                                       <children>
+                                          <Label prefWidth="105.0" text="Số điện thoại:">
+                                             <font>
+                                                <Font name="System Bold" size="16.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="user_PhoneNumber" prefHeight="30.0" text="09...">
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" layoutX="70.0" layoutY="283.0" prefHeight="40.0" prefWidth="420.0">
+                                       <children>
+                                          <Label prefWidth="105.0" text="Ngày sinh:">
+                                             <font>
+                                                <Font name="System Bold" size="16.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="user_Birthday" prefHeight="30.0">
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" layoutX="70.0" layoutY="323.0" prefHeight="40.0" prefWidth="420.0">
+                                       <children>
+                                          <Label prefWidth="105.0" text="Email:">
+                                             <font>
+                                                <Font name="System Bold" size="16.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="user_Email" prefHeight="30.0">
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </HBox>
+                                    <Button fx:id="user_UpdateBtn" layoutX="230.0" layoutY="383.0" mnemonicParsing="false" onAction="#updateBtn" prefHeight="36.0" prefWidth="100.0" styleClass="center-btn" stylesheets="@mainDesign.css" text="Cập nhật" />
+                                 </children>
+                                 <styleClass>
+                                    <String fx:value="user-background" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <HBox fx:id="ct_ChatForm" prefHeight="760.8" prefWidth="1160.0" styleClass="white-background" stylesheets="@mainDesign.css" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <VBox prefHeight="600.0" prefWidth="300.0" styleClass="gray-background" stylesheets="@mainDesign.css">
+                                 <children>
+                                    <HBox alignment="CENTER" prefHeight="40.0" prefWidth="200.0" styleClass="transparent-background" stylesheets="@mainDesign.css">
+                                       <children>
+                                          <TextField prefHeight="30.0" prefWidth="225.0" promptText="Tìm kiếm" stylesheets="@mainDesign.css">
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                             <styleClass>
+                                                <String fx:value="dark-gray-background" />
+                                                <String fx:value="radius" />
+                                             </styleClass>
+                                          </TextField>
+                                          <Button mnemonicParsing="false" prefHeight="30.0" prefWidth="46.0" stylesheets="@mainDesign.css" text="Search">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                             <styleClass>
+                                                <String fx:value="radius" />
+                                                <String fx:value="dark-gray-background" />
+                                             </styleClass>
+                                          </Button>
+                                       </children>
+                                       <VBox.margin>
+                                          <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                       </VBox.margin>
+                                    </HBox>
+                                    <Pane prefHeight="2.0" prefWidth="200.0" styleClass="dark-gray-background" stylesheets="@mainDesign.css" />
+                                    <HBox alignment="CENTER_LEFT" prefHeight="69.0" prefWidth="300.0" styleClass="white-background" stylesheets="@mainDesign.css">
+                                       <children>
+                                          <ImageView fitHeight="60.0" fitWidth="85.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/avatar.jpg" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                          <VBox prefHeight="70.0" prefWidth="230.0">
+                                             <children>
+                                                <Label text="Username">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                </Label>
+                                                <Label layoutX="10.0" layoutY="10.0" text="Username: Text" textFill="#9c9c9c">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                             </children>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                          </VBox>
+                                       </children>
+                                       <VBox.margin>
+                                          <Insets top="10.0" />
+                                       </VBox.margin>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="73.0" prefHeight="69.0" prefWidth="300.0" styleClass="white-background" stylesheets="@mainDesign.css">
+                                       <children>
+                                          <ImageView fitHeight="60.0" fitWidth="85.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/avatar.jpg" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                          <VBox prefHeight="70.0" prefWidth="230.0">
+                                             <children>
+                                                <Label text="Username">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                </Label>
+                                                <Label layoutX="10.0" layoutY="10.0" text="Username: Text" textFill="#9c9c9c">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                             </children>
+                                             <HBox.margin>
+                                                <Insets left="5.0" />
+                                             </HBox.margin>
+                                          </VBox>
+                                       </children>
+                                       <VBox.margin>
+                                          <Insets top="10.0" />
+                                       </VBox.margin>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                              <Pane prefHeight="200.0" prefWidth="2.0" styleClass="dark-gray-background" stylesheets="@mainDesign.css" />
+                              <VBox prefHeight="200.0" prefWidth="858.0">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="60.0" prefWidth="860.0" styleClass="user-infor" stylesheets="@mainDesign.css">
+                                       <children>
+                                          <ImageView fitHeight="50.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/avatar.jpg" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="10.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                          <VBox alignment="CENTER_LEFT" prefHeight="80.0" prefWidth="171.0">
+                                             <children>
+                                                <Label text="Username">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                </Label>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="171.0">
+                                                   <children>
+                                                      <Circle fill="#89db69" radius="4.0" stroke="TRANSPARENT" strokeType="INSIDE">
+                                                         <HBox.margin>
+                                                            <Insets left="6.0" />
+                                                         </HBox.margin>
+                                                      </Circle>
+                                                      <Label text="Online" textFill="#969696">
+                                                         <font>
+                                                            <Font size="14.0" />
+                                                         </font>
+                                                         <HBox.margin>
+                                                            <Insets left="6.0" />
+                                                         </HBox.margin>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                             </children>
+                                             <HBox.margin>
+                                                <Insets left="10.0" />
+                                             </HBox.margin>
+                                          </VBox>
+                                          <Pane prefHeight="60.0" prefWidth="484.0" />
+                                          <ImageView fitHeight="30.0" fitWidth="29.0" layoutX="20.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/phone.png" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="2.0" right="2.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                          <ImageView fitHeight="44.0" fitWidth="44.0" layoutX="252.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/videocall.png" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="2.0" right="2.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                          <ImageView fitHeight="48.0" fitWidth="44.0" layoutX="303.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/3%20chấm.png" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="2.0" right="2.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                       </children>
+                                       <VBox.margin>
+                                          <Insets />
+                                       </VBox.margin>
+                                    </HBox>
+                                    <AnchorPane prefHeight="630.0" prefWidth="860.0" />
+                                    <HBox alignment="CENTER_LEFT" prefHeight="60.0" prefWidth="860.0" styleClass="user-infor" stylesheets="@mainDesign.css">
+                                       <children>
+                                          <TextField prefHeight="50.0" prefWidth="727.0" promptText="Nhập tin nhắn" styleClass="text-field" stylesheets="@mainDesign.css">
+                                             <HBox.margin>
+                                                <Insets left="10.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                          </TextField>
+                                          <ImageView fitHeight="44.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/like.png" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="10.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                          <ImageView fitHeight="36.0" fitWidth="38.0" layoutX="763.0" layoutY="18.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../Image/send.png" />
+                                             </image>
+                                             <HBox.margin>
+                                                <Insets left="10.0" />
+                                             </HBox.margin>
+                                          </ImageView>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </AnchorPane>
+               </center>
+               <left>
+                  <VBox fx:id="ln_Form" alignment="CENTER" prefHeight="600.0" prefWidth="140.0" styleClass="left-nav" stylesheets="@mainDesign.css" BorderPane.alignment="CENTER">
+                     <children>
+                        <Pane layoutX="10.0" layoutY="224.0" prefHeight="102.0" prefWidth="140.0">
+                           <children>
+                              <Label layoutX="14.0" layoutY="24.0" text="Xin chào," textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="18.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="ln_NameLable" layoutX="14.0" layoutY="59.0" text="Username" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                           </children></Pane>
+                        <Pane prefHeight="2.0" prefWidth="200.0" styleClass="custom-background" stylesheets="@mainDesign.css" />
+                        <Button fx:id="ln_ChatBtn" mnemonicParsing="false" onAction="#chatBtn" prefHeight="35.0" prefWidth="125.0" styleClass="nav-btn" stylesheets="@mainDesign.css" text="Hội thoại" textAlignment="CENTER">
+                           <VBox.margin>
+                              <Insets top="15.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="ln_UserBtn" mnemonicParsing="false" onAction="#userBtn" prefHeight="35.0" prefWidth="125.0" styleClass="nav-btn" stylesheets="@mainDesign.css" text="Trang cá nhân" textAlignment="CENTER">
+                           <VBox.margin>
+                              <Insets top="15.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="ln_FriendBtn" layoutX="28.0" layoutY="584.0" mnemonicParsing="false" onAction="#friendBtn" prefHeight="35.0" prefWidth="125.0" styleClass="nav-btn" stylesheets="@mainDesign.css" text="Danh bạ">
+                           <VBox.margin>
+                              <Insets top="15.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="ln_SettingBtn" layoutX="28.0" layoutY="232.0" mnemonicParsing="false" onAction="#settingBtn" prefHeight="35.0" prefWidth="125.0" styleClass="nav-btn" stylesheets="@mainDesign.css" text="Cài đặt">
+                           <VBox.margin>
+                              <Insets bottom="15.0" top="15.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Pane prefHeight="298.0" prefWidth="140.0" VBox.vgrow="ALWAYS" />
+                        <Button fx:id="ln_LogoutBtn" layoutX="28.0" layoutY="584.0" mnemonicParsing="false" onAction="#logoutBtn" prefHeight="36.0" prefWidth="100.0" styleClass="nav-btn" stylesheets="@mainDesign.css" text="Đăng xuất">
+                           <VBox.margin>
+                              <Insets bottom="10.0" top="15.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </VBox>
+               </left>
+            </BorderPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

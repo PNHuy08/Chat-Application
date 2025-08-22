@@ -1,0 +1,72 @@
+.gradient{
+	-fx-background-color: linear-gradient(to bottom right, #0600b4, #00f2ff);
+}
+
+.white-form{
+	-fx-background-color: #fff;
+}
+
+.login-label{
+	-fx-border-color: #1163e7;
+	-fx-border-width: 0 0 0 4px;
+	-fx-padding: 0 0 0 6px;
+}
+
+.button-login{
+	-fx-background-color: linear-gradient(to bottom right, #2682ff, #091fb8);
+	-fx-background-radius: 5px;
+	-fx-cursor: hand;
+}
+
+.button-login:hover{
+	-fx-background-color: linear-gradient(to bottom right, #00bced, #1430fa);
+}
+
+.textfield{
+	-fx-background-color: transparent;
+	-fx-border-color: #1163e7;
+	-fx-border-width: .7px;
+}
+
+.textfield:focused{
+	-fx-border-width: 1.1px;
+}
+
+.create-btn{
+	-fx-background-color: transparent;
+	-fx-border-radius: 5px;
+	-fx-cursor: hand;
+	-fx-border-color: #fff;
+	-fx-border-width: 2px;
+	-fx-text-fill: #fff;
+}
+
+.create-btn:hover{
+	-fx-background-color: #fff;
+	-fx-border-radius: 5px;
+	-fx-text-fill: #1163e7;
+}
+
+.register-label{
+	-fx-background-color: transparent;
+	-fx-border-color: #1163e7;
+	-fx-border-width: .7px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
